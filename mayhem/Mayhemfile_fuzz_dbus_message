@@ -1,0 +1,9 @@
+project: savantenvs/simpleble
+target: fuzz_dbus_message
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dbus_message/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dbus_message
+    libfuzzer: true
+    timeout: 5

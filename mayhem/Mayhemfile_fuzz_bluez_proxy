@@ -1,0 +1,9 @@
+project: savantenvs/simpleble
+target: fuzz_bluez_proxy
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bluez_proxy/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bluez_proxy
+    libfuzzer: true
+    timeout: 5

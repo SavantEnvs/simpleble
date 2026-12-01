@@ -1,0 +1,9 @@
+project: savantenvs/simpleble
+target: fuzz_dongl_serial
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dongl_serial/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_dongl_serial
+    libfuzzer: true
+    timeout: 10
